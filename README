@@ -1,32 +1,59 @@
 # 🛡️ 0xEbyt3Zen | Cybersecurity Analyst
 
-`SOC Operations` | `DFIR` | `Cloud Security` | `Network Defense`
+<p align="left">
+  <img src="https://img.shields.io/badge/Role-SOC%20Analyst-blue?style=flat-square" alt="Role">
+  <img src="https://img.shields.io/badge/Focus-DFIR%20%26%20Cloud-purple?style=flat-square" alt="Focus">
+  <img src="https://img.shields.io/badge/Status-Actively%20Defending-green?style=flat-square" alt="Status">
+</p>
 
 ---
 
 ### 👤 Sobre Mim
-Analista de Cybersecurity com foco em operações de **SOC (Security Operations Center)** e **Resposta a Incidentes**. Especializado em monitoramento de ameaças, análise forense e endurecimento de perímetros. Atualmente, direcionando esforços para a segurança de infraestruturas em nuvem e automação de defesa.
 
-* **🎯 Foco Atual:** Cloud Security & Threat Hunting.
-* **📚 Certificações/Estudos:** Blue Team Ops, Digital Forensics e Incident Response.
+Sou Analista de Cybersecurity com experiência prática em ambientes de **SOC (Security Operations Center)** e **Resposta a Incidentes (DFIR)**. Meu trabalho é focado em monitoramento proativo de ameaças, análise forense profunda e o endurecimento de perímetros críticos. 
+
+Atualmente, dedico meus estudos à **Cloud Security** e à automação de processos de defesa para escalar a segurança em infraestruturas modernas.
+
+* **🎯 Foco Atual:** Cloud Security Architecture & Threat Hunting.
+* **📚 Background:** Blue Team Ops, Digital Forensics e Incident Response.
 
 ---
 
 ### 🛠️ Stack Tecnológica
 
-| Categoria | Tecnologias |
+| Categoria | Tecnologias & Ferramentas |
 | :--- | :--- |
-| **SIEM & Monitoring** | Wazuh, Trend Vision One (XDR/SOAR), Syslog Analysis |
-| **Firewalls & Network** | Fortigate, MikroTik, pfSense |
-| **Vulnerability Mgmt** | Qualys, OpenVAS |
-| **Cloud Security** | Azure Security Center, AWS CloudWatch |
-| **Incident Response** | DFIR, Memory Analysis, Malware Sandbox |
-| **Ticketing & Ops** | ServiceNow, Axur |
+| **SIEM & Monitoring** | ![Wazuh](https://img.shields.io/badge/-Wazuh-000000?style=flat-square&logo=wazuh) ![TrendMicro](https://img.shields.io/badge/-Trend%20Vision%20One-red?style=flat-square) `Syslog` `SOAR` |
+| **Firewalls & Network** | ![Fortinet](https://img.shields.io/badge/-Fortigate-CC0000?style=flat-square) `MikroTik` `pfSense` `Network Defense` |
+| **Vulnerability Mgmt** | ![Qualys](https://img.shields.io/badge/-Qualys-005B94?style=flat-square) `OpenVAS` `Asset Management` |
+| **Cloud Security** | ![Azure](https://img.shields.io/badge/-Azure%20Security-0089D6?style=flat-square&logo=microsoft-azure) ![AWS](https://img.shields.io/badge/-AWS%20CloudWatch-232F3E?style=flat-square&logo=amazon-aws) |
+| **Incident Response** | `DFIR` `Memory Forensics` `Malware Analysis` `Sandboxing` |
+| **Ticketing & Ops** | ![ServiceNow](https://img.shields.io/badge/-ServiceNow-81B5A1?style=flat-square&logo=servicenow) `Axur` |
 
 ---
 
----
+### 📂 Projetos & Lab de Segurança
+
+* 🔍 **[Analise-Forense-Labs]:** Documentação de artefatos e análise de memória em cenários de invasão.
+* 🛡️ **[Hardening-Scripts]:** Conjunto de scripts para endurecimento de servidores Linux/Windows.
+* ☁️ **[Cloud-SOC-Project]:** Implementação de monitoramento em tempo real em ambientes multi-cloud.
 
 ---
 
-> **"In security, we don't just find bugs; we find the story behind them."**
+### 📊 GitHub Stats
+
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=0xEbyt3Zen&show_icons=true&theme=tokyonight&hide_border=true" alt="Stats de 0xEbyt3Zen" height="150">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=0xEbyt3Zen&layout=compact&theme=tokyonight&hide_border=true" alt="Linguagens mais usadas" height="150">
+</p>
+
+---
+
+### 🌐 Conecte-se Comigo
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/SEU_USER_AQUI)
+[![Portfolio](https://img.shields.io/badge/Portfolio-25292e?style=for-the-badge&logo=google-chrome&logoColor=white)](https://seu-portfolio.com)
+
+---
+
+> *"In security, we don't just find bugs; we find the story behind them."*
